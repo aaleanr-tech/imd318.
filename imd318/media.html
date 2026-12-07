@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media | My Greatest Love</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="media-page">
+<script src="photo-viewer.js"></script>
+
+
+<nav>
+    <a class="logo" href="index.html">Nostalgic</a>
+
+    <div class="menu">
+        <a href="index.html">Home</a>
+        <a href="journey.html">Their Journey</a>
+        <a href="memories.html">Memories</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="media.html">Media</a>
+        <a href="contact.html">Contact</a>
+    </div>
+</nav>
+
+<main class="card">
+
+   <section class="media-box">
+    <p class="eyebrow">Two different souls, one place in my heart and songs that remind me of both</p>
+
+    <h2>Terbuang Dalam Waktu</h2>
+    <p><strong>Artist:</strong> Barasuara</p>
+
+    <div class="record">
+        <img src="barasuara.jpeg"
+             alt="Barasuara artist photograph">
+    </div>
+
+    <audio id="mainSong" controls preload="metadata">
+        <source src="barasuara.mp3"
+                type="audio/mpeg">
+        Your browser does not support MP3 audio.
+    </audio>
+
+    <p id="songStatus">
+        Press the play button to listen.
+    </p>
+</section>
+
+
+   <section class="media-box">
+    <p class="eyebrow">RAYA VIDEO WITH AYAH AND MY SIBLINGS</p>
+
+    <h2>A Little Piece of Raya That Will Forever Live in My Heart</h2>
+
+    <video class="portrait-video" controls playsinline>
+        <source src="rayavideo.mp4" type="video/mp4">
+        Your browser does not support video playback.
+    </video>
+
+    <button type="button"
+            class="view-video-button"
+            data-video="rayavideo.mp4">
+        View Larger
+    </button>
+</section>
+
+<section class="media-box">
+    <p class="eyebrow">
+        EVERY MOMENT WE SHARED REMAINS A PART OF MY STORY
+    </p>
+    <h2>Before and Beyond Goodbye</h2>
+    <video class="portrait-video" controls playsinline>
+        <source src="vidmak.MOV" type="video/mp4">
+        Your browser does not support video playback.
+    </video>
+    <button type="button"
+            class="view-video-button"
+            data-video="vidmak.MOV">
+        View Larger
+    </button>
+</section>
+
+
+
+
+</main>
+
+<footer>
+    Created and owned by Alia Nurjeha Binti Alwi | 2026
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
